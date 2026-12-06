@@ -17,3 +17,5 @@ html{scroll-snap-type:y proximity;scroll-padding-top:0}.app{overflow:clip}.app>h
 /* Shift the background video between blue and violet without affecting content. */
 .video-bg video{animation:backgroundHue 14s ease-in-out infinite alternate}@keyframes backgroundHue{0%,15%{filter:hue-rotate(0deg)}85%,100%{filter:hue-rotate(65deg)}}@media(prefers-reduced-motion:reduce){.video-bg video{animation:none}}
 
+
+.hero h1{text-align:center;font-size:clamp(36px,7.6vw,112px)}.hero h1 .million-club{white-space:nowrap}@media(max-width:767px){.hero h1{font-size:clamp(34px,8vw,60px)}}
