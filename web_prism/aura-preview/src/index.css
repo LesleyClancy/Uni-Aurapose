@@ -23,6 +23,6 @@ html{scroll-snap-type:y proximity;scroll-padding-top:0}.app{overflow:clip}.app>h
 .hero h1{font-size:clamp(38px,8.1vw,120px)}@media(max-width:767px){.hero h1{font-size:clamp(36px,8.5vw,64px)}}
 .tizhentong-project{align-items:center}.tizhentong-art{display:flex;align-items:center;justify-content:center}.tizhentong-art img{width:min(100%,520px);height:auto;filter:url(#tizhentong-cutout)}@media(max-width:767px){.tizhentong-project{align-content:center}.tizhentong-art img{width:min(90%,360px)}}
 
-.hero .million-club{animation-delay:-1.5s}
+.hero .million-club{animation-delay:-0.75s}
 
 .feature h2{margin-left:2ch}
