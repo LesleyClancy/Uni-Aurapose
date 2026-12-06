@@ -40,3 +40,4 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 # Retry Pages deployment
+# Retry gradient deployment
